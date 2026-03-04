@@ -1,8 +1,8 @@
 - Top6 Vector Databases
 
-1 Pinecone
-2 Milvus (open source)
-3 Faiss
-4 Weaviate (open source)
+1 Pinecone                      Python, Node.js, Go, Rust
+2 Milvus    (open source)   +   JAVA, Python, Go, C++, Node.js, RESTful
+3 Faiss                         C++, Python
+4 Weaviate  (open source)       JAVA, Python, JavaScript, .NET
 5 Annoy library
-6 Chroma (open source)
+6 Chroma    (open source)       Python
